@@ -1,0 +1,31 @@
+test_api_flow (test_parking.ApiTests.test_api_flow) ... 127.0.0.1 - - [23/Dec/2026 17:57:40] "POST /api/calibrate HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 17:57:40] "POST /api/scan HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 17:57:40] "POST /api/reserve HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 17:57:40] "GET /api/export?lot=camera HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 17:57:40] "POST /api/release HTTP/1.1" 200 -
+ok
+test_dashboard_and_assets (test_parking.ApiTests.test_dashboard_and_assets) ... 127.0.0.1 - - [23/Dec/2026 17:57:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 17:57:40] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 17:57:40] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 17:57:40] "GET /api/frame HTTP/1.1" 200 -
+ok
+test_invalid_api (test_parking.ApiTests.test_invalid_api) ... 127.0.0.1 - - [23/Dec/2026 17:57:40] "POST /api/scan HTTP/1.1" 400 -
+ok
+test_concurrent_reserve (test_parking.StoreTests.test_concurrent_reserve) ... ok
+test_custom_camera (test_parking.StoreTests.test_custom_camera) ... ok
+test_expiration (test_parking.StoreTests.test_expiration) ... ok
+test_initial_counts_and_reopen (test_parking.StoreTests.test_initial_counts_and_reopen) ... ok
+test_recommend_reserve_arrival (test_parking.StoreTests.test_recommend_reserve_arrival) ... ok
+test_recommend_type_cancel (test_parking.StoreTests.test_recommend_type_cancel) ... ok
+test_simulate_arrival_departure (test_parking.StoreTests.test_simulate_arrival_departure) ... ok
+test_aspect_mismatch (test_parking.VisionTests.test_aspect_mismatch) ... ok
+test_each_single_vehicle (test_parking.VisionTests.test_each_single_vehicle) ... ok
+test_empty_and_initial (test_parking.VisionTests.test_empty_and_initial) ... ok
+test_invalid_slot_and_photo (test_parking.VisionTests.test_invalid_slot_and_photo) ... ok
+test_photo_roundtrip (test_parking.VisionTests.test_photo_roundtrip) ... ok
+test_uniform_light_shift (test_parking.VisionTests.test_uniform_light_shift) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 4.811s
+
+OK
